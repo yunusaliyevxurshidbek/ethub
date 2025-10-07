@@ -1,0 +1,84 @@
+name: ethub
+description: "A new Flutter project."
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  go_router: ^16.2.1
+  logger: ^2.6.1
+  loading_animation_widget: ^1.3.0
+  flutter_svg: ^2.2.0
+  google_fonts: ^6.2.1
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.1
+  cloud_firestore: ^6.0.0
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  intl_phone_number_input: ^0.7.4
+  pinput: ^5.0.1
+  lottie: ^3.3.2
+  image_picker: ^1.2.0
+  animated_custom_dropdown: ^3.1.1
+  easy_localization: ^3.0.8
+  dio: ^5.9.0
+  shared_preferences: ^2.5.3
+  bloc: ^9.0.0
+  device_info_plus: ^9.1.0
+  package_info_plus: ^4.2.0
+  uuid: ^4.1.0
+  shimmer: ^3.0.0
+  dotted_border: ^3.1.0
+  slide_to_act: ^2.0.2
+  flutter_rating_stars: ^1.1.0
+  url_launcher: ^6.3.2
+  android_id: ^0.3.3
+  video_player: ^2.10.0
+  chewie: ^1.7.5
+  auto_size_text: ^3.0.0
+  flutter_html: ^3.0.0
+  expandable_text: ^2.3.0
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: "^0.14.4"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/main_icon_blue.png"
+  image_path_ios: "assets/images/main_icon_blue.png"
+  remove_alpha_ios: true
+  background_color_ios: "#ffffff"
+  adaptive_icon_background: "#ffffff"
+
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/payments/
+
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+
